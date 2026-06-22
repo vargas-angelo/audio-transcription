@@ -1,0 +1,9 @@
+# Streamlit defaults to server.maxUploadSize = 200 (megabytes) so browser uploads
+# cannot overwhelm server RAM or hold giant HTTP bodies open on shared deployments.
+# This project raises the cap for long/local WAV recordings; adjust downward if needed.
+[server]
+maxUploadSize = 51200
+maxMessageSize = 2048
+# Avoid scanning every imported module for paths; SpeechBrain's lazy submodules can
+# crash the watcher (e.g. optional k2) when it touches ``module.__file__``.
+fileWatcherType = "none"

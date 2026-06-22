@@ -1,0 +1,12 @@
+
+to run the app:
+
+1) activate the environment (if you are not already in the local environment) 
+
+source .venv/bin/activate
+
+2) 
+streamlit run app.py
+
+3) To quit use CTRL-C from terminal
+
